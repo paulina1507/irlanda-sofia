@@ -65,12 +65,12 @@
         "note": "Madrinas de Bautizo"
       }
     ],
-    "text": "Llenos de fe y amor, presentamos ante Dios a nuestro hijo para recibir el Sacramento del Bautismo y te invitamos a acompañarnos en este momento tan especial.",
+    "text": "Llenos de fe y amor, presentamos ante Dios a nuestro hija para recibir el Sacramento del Bautismo y te invitamos a acompañarnos en este momento tan especial.",
     "icon": "assets/img/cruz.svg"
   },
   "gratitude": {
     "title": "Con gratitud",
-    "text": "Agradecemos a Dios y a cada uno de ustedes por acompañarnos en este día tan especial para nuestra familia."
+    "text": "Agradecemos a Dios y a cada uno de ustedes por acompañarnos en este día tan importante para nuestra familia."
   },
   "location": {
     "title": "Ceremonia y celebración",
@@ -82,14 +82,14 @@
         "time": "03:00 PM",
         "image": "assets/img/ceremonia.png",
         "place": "Parroquia del Sagrado Corazón de Jesús",
-        "address": "Calle Veracruz 225, Col. Republica, 78740 Matehuala",
+        "address": "Calle Veracruz 225, Col. República, 78740 Matehuala",
         "map": "https://maps.app.goo.gl/5Y5LjAXZHP8RZJ9Y7"
       },
       {
         "title": "Celebración",
         "time": "04:00 PM",
         "image": "assets/img/recepcion.png",
-        "place": "El Jardin Eventos",
+        "place": "El Jardín Eventos",
         "address": "Calle Mariano Matamoros 417E, El Fraile, 78700 Matehuala",
         "map": "https://maps.app.goo.gl/rYSHH3ovYimZDH6LA"
       }
@@ -114,10 +114,6 @@
         "icon": "assets/img/12.svg"
       }
     ]
-  },
-  "celebration": {
-    "title": "Un día de fe y amor",
-    "text": "Acompáñanos a celebrar este momento tan importante y significativo para nuestra familia."
   },
   "dresscode": {
     "title": "Código de Vestimenta",
@@ -162,7 +158,7 @@
   "rsvp": {
     "phone": "524881441411",
     "title": "Confirmación de Asistencia",
-    "intro": "Será un honor contar con tu presencia.",
+    "intro": "Nos encantará contar contigo. Por favor confirma tu asistencia.",
     "fields": {
       "namePlaceholder": "Nombre completo",
       "attendancePlaceholder": "¿Podrás acompañarnos?",

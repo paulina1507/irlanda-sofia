@@ -81,7 +81,7 @@
         "title": "Ceremonia Religiosa",
         "time": "03:00 PM",
         "image": "assets/img/ceremonia.png",
-        "place": "Parroquia del Sagrado Corazón",
+        "place": "Parroquia del Sagrado Corazón de Jesús",
         "address": "Calle Veracruz 225, Col. Republica, 78740 Matehuala",
         "map": "https://maps.app.goo.gl/5Y5LjAXZHP8RZJ9Y7"
       },
@@ -110,7 +110,7 @@
       },
       {
         "time": "06:00 PM - 09:00 PM",
-        "text": "Ameniza Amenaza Norteña",
+        "text": "Música en vivo por Amenaza Norteña",
         "icon": "assets/img/12.svg"
       }
     ]

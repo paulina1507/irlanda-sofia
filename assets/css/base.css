@@ -99,7 +99,7 @@ p {
 .section-title {
   font-family: var(--font-script);
   font-size: 3rem;
-  color: var(--color-primary);
+  color: var(--color-gold);
   text-align: center;
   margin-bottom: var(--space-md);
 }
@@ -126,18 +126,22 @@ p {
   font-size: var(--fs-small);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  transition: all var(--transition-fast);
   cursor: pointer;
+  margin-top: 10px;
 }
 
 .btn-primary {
-  background-color: var(--color-primary);
-  color: var(--text-inverse);
+  background: transparent;
+  color: black;
+  border: 2px solid var(--color-primary);
 }
 
 .btn-primary:hover {
-  background-color: var(--color-accent);
-  color: var(--text-inverse);
+  background: var(--color-gold);
+  color: white;
+  border: 2px solid var(--color-gold);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(201, 166, 70, 0.35);
 }
 
 /* =========================
@@ -146,7 +150,13 @@ p {
 .divider {
   width: 80px;
   height: 1px;
-  background-color: var(--line-soft);
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--color-gold),
+    transparent
+  );
+
   margin: var(--space-md) auto;
 }
 

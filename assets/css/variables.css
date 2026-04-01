@@ -3,16 +3,18 @@
      BRAND / IDENTIDAD
      ========================= */
 
-  --color-primary: #d88fa3;     /* 🌸 rosa principal */
-  --color-accent: #f3c9d6;      /* 💗 rosa claro elegante */
-  --color-envelope: #f2b6c6;    /* 💌 sobre rosita */
-
+  --color-primary: #d88fa3; /* 🌸 rosa principal */
+  --color-accent: #f3c9d6; /* 💗 rosa claro elegante */
+  --color-envelope: #f2b6c6; /* 💌 sobre rosita */
+  --color-gold: #c9a646;
+  --color-gold-soft: #e7d6a3;
+  --color-gold-light: #f5ecd3;
   /* =========================
      BACKGROUNDS
      ========================= */
 
   --bg-main: #ffffff;
-  --bg-section: #fdf3f6;        /* fondo rosita suave */
+  --bg-section: #fdf3f6; /* fondo rosita suave */
   --bg-overlay: rgba(0, 0, 0, 0.35);
 
   /* =========================
@@ -27,16 +29,16 @@
   /* =========================
      LÍNEAS & SOMBRAS
      ========================= */
-  --line-soft: #f4d9e1;         /* líneas rositas */
+  --line-soft: #f4d9e1; /* líneas rositas */
   --shadow-soft: 0 18px 38px rgba(0, 0, 0, 0.12);
   --shadow-light: 0 8px 20px rgba(0, 0, 0, 0.08);
 
   /* =========================
      TIPOGRAFÍAS
      ========================= */
-  --font-script: 'Great Vibes', cursive;
-  --font-title: 'Playfair Display', serif;
-  --font-base: 'Poppins', sans-serif;
+  --font-script: "Great Vibes", cursive;
+  --font-title: "Playfair Display", serif;
+  --font-base: "Poppins", sans-serif;
 
   /* =========================
      ESCALA TIPOGRÁFICA
@@ -69,5 +71,4 @@
   --radius-sm: 6px;
   --radius-md: 12px;
   --radius-lg: 24px;
-
 }

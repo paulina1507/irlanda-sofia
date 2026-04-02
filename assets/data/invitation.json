@@ -42,7 +42,7 @@
   "hero": {
     "pretitle": "Santo Bautismo",
     "names": "Irlanda Sofía",
-    "date": "2026-04-19T15:00:00",
+    "date": "2026-04-19T10:00:00",
     "background": "assets/img/hero.png"
   },
   "presentation": {
@@ -79,7 +79,7 @@
     "places": [
       {
         "title": "Ceremonia Religiosa",
-        "time": "03:00 PM",
+        "time": "10:00 AM",
         "image": "assets/img/ceremonia.png",
         "place": "Parroquia del Sagrado Corazón de Jesús",
         "address": "Calle Veracruz 225, Col. República, 78740 Matehuala",
@@ -87,7 +87,7 @@
       },
       {
         "title": "Celebración",
-        "time": "04:00 PM",
+        "time": "03:00 PM",
         "image": "assets/img/recepcion.png",
         "place": "El Jardín Eventos",
         "address": "Calle Mariano Matamoros 417E, El Fraile, 78700 Matehuala",
@@ -99,9 +99,14 @@
     "title": "Programa",
     "items": [
       {
-        "time": "03:00 PM",
+        "time": "10:00 AM",
         "text": "Celebración del Sacramento del Bautismo",
         "icon": "assets/img/3.svg"
+      },
+      {
+        "time": "03:00 PM",
+        "text": "Recepción",
+        "icon": "assets/img/6.svg"
       },
       {
         "time": "04:00 PM - 06:00 PM",
